@@ -1,0 +1,4 @@
+# Ignore build and docs output
+/out/
+/docs/
+/*.class
